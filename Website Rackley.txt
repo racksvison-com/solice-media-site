@@ -1,0 +1,8 @@
+	•	index.html
+	•	services.html
+	•	process.html
+	•	pricing.html
+	•	portfolio.html
+	•	about.html
+	•	contact.html
+	•	styles.css
